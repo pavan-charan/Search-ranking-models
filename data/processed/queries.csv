@@ -1,0 +1,301 @@
+query_id,query_text
+1,how to sort a list in python using lambda
+2,what is a generator and yield in python
+3,python decorator function tutorial
+4,dictionary comprehension syntax in python
+5,supervised vs unsupervised machine learning
+6,how to prevent overfitting in machine learning models
+7,what is gradient boosting and random forest
+8,difference between regression and classification
+9,difference between inner join and left join in sql
+10,why do we use database indexes and primary keys
+11,what are acid properties in relational databases
+12,nosql vs sql database comparison
+13,what is react state and props
+14,rest api design principles and http methods
+15,difference between client-side and server-side rendering
+16,how does virtual dom work in react framework
+17,how to resolve git merge conflicts in a branch
+18,difference between git merge and git rebase
+19,what is git commit and git push command
+20,how to undo last commit in git repository
+21,explain decorators in relation to dictionary
+22,explain join in relation to foreign key
+23,explain framework in relation to http
+24,explain frontend in relation to http
+25,explain gradient boosting in relation to machine learning
+26,explain conflict in relation to merge
+27,explain random forest in relation to regression
+28,explain javascript in relation to dom
+29,explain lambda in relation to generator
+30,explain rest in relation to html
+31,explain css in relation to javascript
+32,explain regression in relation to features
+33,explain join in relation to sql
+34,explain css in relation to api
+35,explain list in relation to generator
+36,explain branch in relation to pull
+37,explain dictionary in relation to list
+38,explain dataset in relation to overfitting
+39,explain overfitting in relation to features
+40,explain push in relation to commit
+41,explain sort in relation to yield
+42,explain foreign key in relation to database
+43,explain yield in relation to comprehension
+44,explain http in relation to rest
+45,explain comprehension in relation to list
+46,explain query in relation to nosql
+47,explain features in relation to classification
+48,explain database in relation to sql
+49,explain repository in relation to commit
+50,explain generator in relation to yield
+51,explain comprehension in relation to generator
+52,explain classification in relation to features
+53,explain decorators in relation to list
+54,explain frontend in relation to html
+55,explain lambda in relation to comprehension
+56,explain comprehension in relation to sort
+57,explain react in relation to framework
+58,explain clone in relation to branch
+59,explain random forest in relation to machine learning
+60,explain rest in relation to dom
+61,explain frontend in relation to dom
+62,explain machine learning in relation to regression
+63,explain rebase in relation to git
+64,explain gradient boosting in relation to dataset
+65,explain html in relation to css
+66,explain decorators in relation to generator
+67,explain select in relation to nosql
+68,explain overfitting in relation to classification
+69,explain repository in relation to push
+70,explain comprehension in relation to yield
+71,explain supervised in relation to random forest
+72,explain machine learning in relation to features
+73,explain lambda in relation to python
+74,explain lambda in relation to list
+75,explain machine learning in relation to features
+76,explain commit in relation to rebase
+77,explain lambda in relation to dictionary
+78,explain list in relation to generator
+79,explain css in relation to html
+80,explain framework in relation to css
+81,explain python in relation to yield
+82,explain repository in relation to clone
+83,explain merge in relation to pull
+84,explain index in relation to database
+85,explain select in relation to query
+86,explain branch in relation to merge
+87,explain javascript in relation to frontend
+88,explain index in relation to nosql
+89,explain regression in relation to supervised
+90,explain foreign key in relation to acid
+91,explain git in relation to push
+92,explain comprehension in relation to decorators
+93,explain branch in relation to push
+94,explain rest in relation to css
+95,explain comprehension in relation to decorators
+96,explain features in relation to classification
+97,explain foreign key in relation to index
+98,explain random forest in relation to supervised
+99,explain foreign key in relation to query
+100,explain database in relation to foreign key
+101,explain list in relation to generator
+102,explain react in relation to backend
+103,explain query in relation to join
+104,explain primary key in relation to index
+105,explain framework in relation to html
+106,explain api in relation to dom
+107,explain lambda in relation to comprehension
+108,explain decorators in relation to lambda
+109,explain framework in relation to frontend
+110,explain dataset in relation to supervised
+111,explain react in relation to html
+112,explain select in relation to acid
+113,explain overfitting in relation to gradient boosting
+114,explain index in relation to join
+115,explain machine learning in relation to gradient boosting
+116,explain dataset in relation to regression
+117,explain javascript in relation to dom
+118,explain machine learning in relation to overfitting
+119,explain comprehension in relation to python
+120,explain random forest in relation to gradient boosting
+121,explain index in relation to join
+122,explain repository in relation to push
+123,explain machine learning in relation to supervised
+124,explain javascript in relation to http
+125,explain html in relation to api
+126,explain commit in relation to clone
+127,explain sql in relation to primary key
+128,explain react in relation to dom
+129,explain rebase in relation to repository
+130,explain frontend in relation to html
+131,explain features in relation to overfitting
+132,explain gradient boosting in relation to random forest
+133,explain rest in relation to backend
+134,explain generator in relation to python
+135,explain frontend in relation to html
+136,explain yield in relation to sort
+137,explain conflict in relation to pull
+138,explain generator in relation to lambda
+139,explain backend in relation to rest
+140,explain html in relation to rest
+141,explain database in relation to index
+142,explain backend in relation to rest
+143,explain gradient boosting in relation to classification
+144,explain html in relation to rest
+145,explain gradient boosting in relation to features
+146,explain html in relation to http
+147,explain python in relation to lambda
+148,explain push in relation to pull
+149,explain framework in relation to api
+150,explain classification in relation to overfitting
+151,explain list in relation to dictionary
+152,explain rest in relation to api
+153,explain dictionary in relation to yield
+154,explain frontend in relation to http
+155,explain dataset in relation to regression
+156,explain conflict in relation to merge
+157,explain lambda in relation to decorators
+158,explain git in relation to merge
+159,explain nosql in relation to foreign key
+160,explain classification in relation to features
+161,explain rebase in relation to clone
+162,explain dictionary in relation to comprehension
+163,explain gradient boosting in relation to overfitting
+164,explain sort in relation to lambda
+165,explain framework in relation to css
+166,explain frontend in relation to javascript
+167,explain comprehension in relation to generator
+168,explain acid in relation to join
+169,explain regression in relation to dataset
+170,explain foreign key in relation to index
+171,explain database in relation to sql
+172,explain commit in relation to clone
+173,explain yield in relation to dictionary
+174,explain generator in relation to yield
+175,explain sort in relation to dictionary
+176,explain generator in relation to yield
+177,explain rebase in relation to clone
+178,explain yield in relation to generator
+179,explain framework in relation to html
+180,explain comprehension in relation to generator
+181,explain gradient boosting in relation to machine learning
+182,explain random forest in relation to classification
+183,explain dom in relation to rest
+184,explain comprehension in relation to sort
+185,explain sort in relation to comprehension
+186,explain nosql in relation to primary key
+187,explain yield in relation to dictionary
+188,explain join in relation to sql
+189,explain branch in relation to pull
+190,explain push in relation to conflict
+191,explain clone in relation to merge
+192,explain dataset in relation to overfitting
+193,explain rest in relation to http
+194,explain python in relation to yield
+195,explain dictionary in relation to comprehension
+196,explain branch in relation to rebase
+197,explain gradient boosting in relation to regression
+198,explain repository in relation to pull
+199,explain query in relation to nosql
+200,explain dataset in relation to supervised
+201,explain yield in relation to python
+202,explain features in relation to dataset
+203,explain rebase in relation to clone
+204,explain primary key in relation to database
+205,explain python in relation to comprehension
+206,explain clone in relation to branch
+207,explain foreign key in relation to index
+208,explain random forest in relation to features
+209,explain overfitting in relation to supervised
+210,explain select in relation to foreign key
+211,explain acid in relation to query
+212,explain rebase in relation to git
+213,explain rest in relation to css
+214,explain commit in relation to repository
+215,explain javascript in relation to frontend
+216,explain dictionary in relation to sort
+217,explain css in relation to rest
+218,explain frontend in relation to css
+219,explain supervised in relation to machine learning
+220,explain http in relation to dom
+221,explain database in relation to sql
+222,explain classification in relation to dataset
+223,explain backend in relation to frontend
+224,explain conflict in relation to clone
+225,explain react in relation to javascript
+226,explain yield in relation to sort
+227,explain database in relation to acid
+228,explain join in relation to sql
+229,explain sort in relation to dictionary
+230,explain regression in relation to features
+231,explain machine learning in relation to classification
+232,explain acid in relation to primary key
+233,explain conflict in relation to repository
+234,explain pull in relation to commit
+235,explain pull in relation to git
+236,explain acid in relation to nosql
+237,explain push in relation to repository
+238,explain repository in relation to branch
+239,explain html in relation to javascript
+240,explain index in relation to query
+241,explain conflict in relation to merge
+242,explain nosql in relation to index
+243,explain primary key in relation to query
+244,explain primary key in relation to index
+245,explain index in relation to sql
+246,explain database in relation to sql
+247,explain branch in relation to git
+248,explain javascript in relation to dom
+249,explain regression in relation to machine learning
+250,explain python in relation to comprehension
+251,explain supervised in relation to overfitting
+252,explain dictionary in relation to yield
+253,explain generator in relation to python
+254,explain javascript in relation to react
+255,explain join in relation to index
+256,explain backend in relation to css
+257,explain list in relation to generator
+258,explain index in relation to acid
+259,explain supervised in relation to gradient boosting
+260,explain framework in relation to html
+261,explain foreign key in relation to acid
+262,explain lambda in relation to comprehension
+263,explain generator in relation to decorators
+264,explain acid in relation to database
+265,explain dom in relation to framework
+266,explain classification in relation to features
+267,explain react in relation to api
+268,explain list in relation to decorators
+269,explain regression in relation to classification
+270,explain branch in relation to conflict
+271,explain features in relation to random forest
+272,explain decorators in relation to dictionary
+273,explain generator in relation to dictionary
+274,explain api in relation to frontend
+275,explain supervised in relation to regression
+276,explain generator in relation to python
+277,explain features in relation to overfitting
+278,explain conflict in relation to clone
+279,explain commit in relation to repository
+280,explain pull in relation to commit
+281,explain api in relation to http
+282,explain generator in relation to comprehension
+283,explain pull in relation to merge
+284,explain rebase in relation to clone
+285,explain frontend in relation to css
+286,explain dictionary in relation to list
+287,explain primary key in relation to database
+288,explain branch in relation to git
+289,explain regression in relation to machine learning
+290,explain classification in relation to gradient boosting
+291,explain sort in relation to yield
+292,explain dataset in relation to supervised
+293,explain list in relation to comprehension
+294,explain generator in relation to yield
+295,explain database in relation to primary key
+296,explain javascript in relation to css
+297,explain branch in relation to commit
+298,explain branch in relation to repository
+299,explain frontend in relation to javascript
+300,explain generator in relation to lambda
